@@ -75,13 +75,3 @@ V0 is a computational device. It must only be large enough: the default
 
 Because `eps` and `n_R` come from the mean and variance of the same data, the model
 always reproduces those two. Only the shape of the histogram tests the model.
-
-## Differences from `pch_analysis.py`
-
-- The PSF average uses adaptive quadrature in `rho` instead of a 4000-point
-  midpoint grid. The model is the same.
-- Multi-component models are removed.
-- Expected frequencies use the actual number of time bins, not a fixed number.
-- `pch` warns if probability is lost above `MAX_PHOTON`.
-- chi^2 includes empty bins and the high-count tail, and merges bins with a low
-  expected count. Its values are not comparable with those of `pch_analysis.py`.
