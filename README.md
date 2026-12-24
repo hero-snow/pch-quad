@@ -75,3 +75,11 @@ V0 is a computational device. It must only be large enough: the default
 
 Because `eps` and `n_R` come from the mean and variance of the same data, the model
 always reproduces those two. Only the shape of the histogram tests the model.
+
+## Citation
+
+To cite the version used in a paper, use its version DOI:
+
+> Oikawa, H. (2026). pch-quad (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25586675
+
+https://doi.org/10.5281/zenodo.25586674 always points to the latest version.
