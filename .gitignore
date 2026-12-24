@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.venv/
+
+# measurement data and model curves
+*.csv

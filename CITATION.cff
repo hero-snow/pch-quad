@@ -1,0 +1,12 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "pch-quad: single-species photon counting histogram by numerical integration over the PSF"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/hero-snow/pch-quad"
+authors:
+  - family-names: Oikawa
+    given-names: Hiroyuki
+    affiliation: "MOLCURE Inc."
+    orcid: "https://orcid.org/0000-0001-5216-0813"
